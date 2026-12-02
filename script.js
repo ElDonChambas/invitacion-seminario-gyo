@@ -162,6 +162,10 @@ document.addEventListener("DOMContentLoaded", () => {
     aguirre: "Dr. Alfredo Aguirre",
     sandoval: "Dra. Ana Gloria Sandoval",
     sanchez: "Dr. Roberto Edmundo Sánchez Ochoa",
+    rodriguez: "Dra. Carmen Rodríguez",
+    gomez: "Dra. Daysi de Gomez",
+    fuente: "Dra. Margarita de Fuente",
+    enriquez: "Dra. Guadalupe Enríquez",
     consejo: {
       saludo: "Estimado",
       nombre: "Consejo Técnico",
