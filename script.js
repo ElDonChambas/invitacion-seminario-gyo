@@ -166,7 +166,7 @@ document.addEventListener("DOMContentLoaded", () => {
     rodriguez: "Dra. Carmen Rodríguez",
     gomez: "Dra. Georgina Gomez",
     fuente: "Dra. Margarita de Fuente",
-    Araujo: "Dra. Guadalupe de Araujo",
+    araujo: "Dra. Guadalupe de Araujo",
     consejo: {
       saludo: "Estimado",
       nombre: "Consejo Técnico",
